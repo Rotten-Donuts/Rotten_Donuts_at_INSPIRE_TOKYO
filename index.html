@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotten Donuts</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            color: #111111;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .gallery img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade {
+            opacity: 0;
+            animation: fadeIn 1s ease-out forwards;
+        }
+
+        .image01 { animation-delay: 0.1s; }
+        .image02 { animation-delay: 0.5s; }
+        .image03 { animation-delay: 0.9s; }
+
+        .discover {
+            text-align: center;
+            padding: 50px 20px 60px;
+        }
+
+        .discover h2 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 24px;
+            animation-delay: 1.3s;
+        }
+
+        .discover a {
+            display: block;
+            width: fit-content;
+            margin: 0 auto 14px;
+            color: #111111;
+            font-size: 15px;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            transition: color 0.3s ease;
+        }
+
+        .discover a:hover {
+            color: #999999;
+        }
+
+        .link01 { animation-delay: 1.6s; }
+        .link02 { animation-delay: 1.9s; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .fade {
+                opacity: 1;
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="gallery">
+            <img src="image01.jpg" class="fade image01" alt="Rotten Donuts – 1">
+            <img src="image02.jpg" class="fade image02" alt="Rotten Donuts – 2">
+            <img src="image03.jpg" class="fade image03" alt="Rotten Donuts – 3">
+        </section>
+
+        <footer class="discover">
+
+            <h2 class="fade">Discover more</h2>
+
+            <a href="https://rd.ubies.asia/event"
+               class="fade link01"
+               target="_blank"
+               rel="noopener noreferrer">
+                Rotten Donuts: official website
+            </a>
+
+            <a href="https://www.instagram.com/ubies_asia/"
+               class="fade link02"
+               target="_blank"
+               rel="noopener noreferrer">
+                ubies: INSTAGRAM
+            </a>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
